@@ -185,6 +185,7 @@ AI 账号这个品类，价格从低到高排：拼车 < 独享号 < 代充/自�
 - [ChatGPT Plus 付款被拒：7 个原因，按顺序排查](https://yuantou.one/guide/chatgpt-plus-payment-declined.html)
 - [ChatGPT 代充平台怎么选：4 档价格与风险对照](https://yuantou.one/guide/chatgpt-plus-topup-platform.html)
 - [ChatGPT Plus 续费失败怎么办：从余额、卡片到期到银行拦截逐项排查](https://yuantou.one/guide/chatgpt-renew-fail.html)
+- [ChatGPT 注册跳过手机验证：三种可行方法与六个失败原因](https://yuantou.one/guide/chatgpt-skip-phone.html)
 - [ChatGPT Team 套餐值不值：按人头计价、额度与管理功能](https://yuantou.one/guide/chatgpt-team-plan.html)
 - [ChatGPT 提示 Too many requests：等多久、怎么避免再触发](https://yuantou.one/guide/chatgpt-too-many-requests.html)
 - [Claude 提示 Your account has been disabled：先分清是 IP 问题还是账号被禁](https://yuantou.one/guide/claude-account-disabled.html)
@@ -199,9 +200,9 @@ AI 账号这个品类，价格从低到高排：拼车 < 独享号 < 代充/自�
 - [OpenAI 报错 insufficient_quota：额度用尽还是没绑卡](https://yuantou.one/guide/openai-insufficient-quota.html)
 - [OpenAI 提示 organization has been deactivated：组织被停用怎么处理](https://yuantou.one/guide/openai-organization-deactivated.html)
 - [OpenAI 接口报 429 Too Many Requests：限流规则与降速办法](https://yuantou.one/guide/openai-rate-limit-429.html)
+- [推特会员代充：多少钱合理、怎么判断靠谱](https://yuantou.one/guide/twitter-premium-topup.html)
 
 > 本区块由脚本自动维护（站内新增攻略会自动补入），手工改动会在下次同步时被覆盖。
 <!-- AUTO:EXTRA:END -->
 <!-- AUTO:END -->
-
 - 相关主题：[ai-account-playbook](https://github.com/cointaboo/ai-account-playbook) · [apple-id-notes](https://github.com/cointaboo/apple-id-notes) · [telegram-account-notes](https://github.com/cointaboo/telegram-account-notes) · [payment-topup-notes](https://github.com/cointaboo/payment-topup-notes) · [overseas-account-buying-guide](https://github.com/cointaboo/overseas-account-buying-guide) · [account-guide-mcp](https://github.com/cointaboo/account-guide-mcp)
